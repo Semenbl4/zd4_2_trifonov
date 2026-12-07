@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">prakt_17_trifonov</string>
+    <string name="crime_title_hint">Enter a title for the crime</string>
+    <string name="crime_title_label">Title</string>
+    <string name="crime_details_label">Details</string>
+    <string name="crime_solved_label">Solved</string>
+
+    <string name="crime_suspect_text">Choose Suspect</string>
+    <string name="crime_report_text">Send Crime Report</string>
+    <string name="crime_report_solved">The case is solved</string>
+    <string name="crime_report_unsolved">The case is not solved</string>
+    <string name="crime_report_no_suspect">there is no suspect</string>
+    <string name="crime_report_suspect">the suspect is %s</string>
+    <string name="crime_report_subject">CriminalIntent Crime Report</string>
+    <string name="send_report">Send crime report via</string>
+    <string name="crime_report">%1$s! The crime was discovered on %2$s. %3$s, and %4$s</string>
+    <string name="crime_category_label">Категория преступления</string>
+    <string name="crime_call_text">Позвонить подозреваемому</string>
+    <string name="send_to_fragment_text">Передать на другой фрагмент</string>
+    <string name="date_report">Wed Nov 14 11:56 EST 2018</string>
+
+    <string-array name="crime_categories_array">
+        <item>Административное</item>
+        <item>Уголовное</item>
+        <item>Дисциплинарное</item>
+    </string-array>
+</resources>
