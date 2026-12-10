@@ -129,6 +129,8 @@ class CrimeFragment : Fragment() {
                 MainActivity.crimesList.add(crime)
             } else {
                 crime.title = titleField.text.toString()
+                crime.solved = solvedCheckBox.isChecked
+                crime.category = categorySpinner.selectedItem.toString()
             }
             val detailFragment = CrimeDetailViewFragment.newInstance(
                 crime.title, crime.suspect, crime.phone, crime.category, getCrimeReport()
