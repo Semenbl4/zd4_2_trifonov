@@ -17,10 +17,13 @@ import androidx.fragment.app.Fragment
 
 private const val REQUEST_CONTACT = 1
 private const val DATE_FORMAT = "EEE, MMM, dd"
+private const val ARG_CRIME_ID = "crime_id"
 
 class CrimeFragment : Fragment() {
 
+
     private lateinit var crime: Crime
+
     private lateinit var titleField: EditText
     private lateinit var dateButton: Button
     private lateinit var solvedCheckBox: CheckBox
@@ -64,7 +67,22 @@ class CrimeFragment : Fragment() {
             text = crime.date.toString()
             isEnabled = false
         }
+        titleField.setText(crime.title)
+        solvedCheckBox.isChecked = crime.solved
 
+        if (crime.suspect.isNotBlank()) {
+            suspectButton.text = crime.suspect
+        }
+
+        val adapter = categorySpinner.adapter
+        if (adapter != null) {
+            for (i in 0 until adapter.count) {
+                if (adapter.getItem(i).toString() == crime.category) {
+                    categorySpinner.setSelection(i)
+                    break
+                }
+            }
+        }
         return view
     }
 
